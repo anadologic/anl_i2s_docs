@@ -13,7 +13,7 @@ The combined project completed implementation and bitstream generation. The fina
 | Native only, out of context | +76.751 | +0.132 |
 | AXI4-Stream only, out of context | +73.666 | +0.028 |
 
-The two out-of-context runs use a nominal 81.380 ns clock. Their results cover internal paths only. Vivado warns about port locations and clock sources for these standalone modules. The integrated board design is the reference for pin timing. No frequency sweep was performed.
+The two out-of-context runs use a nominal 81.380 ns clock. Their results cover internal paths only. The [IP Catalog checks](reproduction.md#ip-catalog-package) give routed results at 100 MHz for nine AMD families. Vivado warns about port locations and clock sources for these standalone modules. The integrated board design is the reference for pin timing. No frequency sweep was performed.
 
 ## Timing review
 

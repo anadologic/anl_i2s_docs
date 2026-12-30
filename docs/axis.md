@@ -17,6 +17,10 @@ The stream has no packets or optional sidebands. Every beat has both lanes. Add 
 
 For the 48 kHz example each stream carries 384,000 bytes/s including lane extension. An uninterrupted stream cannot pause the physical clocks. Count `tx_underrun_o` and `rx_overrun_o` in system logic if software needs fault history.
 
+## Vivado IP Catalog
+
+The customer package includes this wrapper in its `ip/` folder as `anadologic.com:ip:anl_i2s_axis:1.0`. Add that folder as an IP repository in Vivado. Playback and capture appear as the AXI4-Stream interfaces `s_axis` and `m_axis`, both associated with `aclk` and `aresetn`. The dialog sets the four generics and rejects unsupported combinations. The streams have no TLAST. The stream source and sink must run on the audio reference clock or cross to it through a clock converter such as an asynchronous AXI4-Stream FIFO.
+
 ## Signed lane examples
 
 | Sample bits | Left PCM | Right PCM | RX TDATA, most significant lane first |

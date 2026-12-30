@@ -1,8 +1,10 @@
-# I²S v1.0.0 on the ZedBoard
+# I²S on the ZedBoard
 
 **30 December 2026 · ZedBoard Rev E · XC7Z020 · Vivado 2023.2 · Windows**
 
 Both native I²S and AXI4-Stream passed digital loopback, fault recovery and stereo loopback through the physical ADAU1761. The worst measured separation was **76.465 dB** against a 30 dB minimum.
+
+These results were recorded for v1.0.0. Version 1.0.1 changes no RTL, constraint or board design file, so they apply to it as well. The board tests were not repeated for v1.0.1.
 
 [Run data](zedboard_20261230.csv) · [Test procedure](reproduction.md#hardware-procedure) · [Timing](timing.md) · [Utilization](utilization.md) · [Simulation](verification.md)
 

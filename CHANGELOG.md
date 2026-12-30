@@ -1,5 +1,13 @@
 # AnadoLogic I²S release notes
 
+## 1.0.1 · 30 December 2026
+
+The RTL, testbenches, constraints and ZedBoard example are identical to 1.0.0. Existing designs need no change.
+
+- **Simulation in Vivado.** A new script runs the quick or full self-checking regression and the ZedBoard bench in Vivado XSim 2023.2. The results match QuestaSim. See the [verification report](reports/verification.md#vivado-xsim-regression).
+- **Vivado IP Catalog.** The AXI4-Stream core is supplied as a packaged IP with a configuration dialog and AXI4-Stream, clock and reset interfaces. See the [package checks](reports/reproduction.md#ip-catalog-package).
+- **License.** Individuals can now purchase the IP as well as organizations. The text states that projects, products, units, sites and locations are unlimited and that redistribution, resale and sharing are prohibited. It adds a limitation of liability and governing law. Reuse of the four supplied I²C files is still included. The [license](LICENSE) is published with the public documentation so it can be read before purchase.
+
 ## 1.0.0 · 30 December 2026
 
 Initial commercial release of the full-duplex stereo clock controller. The [datasheet](docs/anl_i2s_datasheet.pdf) covers the two interfaces, wire timing, resource use and ZedBoard measurements.

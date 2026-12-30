@@ -1,6 +1,6 @@
 # I²S verification
 
-**Passed in QuestaSim 10.7c on 29 December 2026 and repeated from an isolated extraction on 30 December.** Both RTL profiles compiled the core with VHDL-93 lint and synthesis checks and the benches with VHDL-2008. Quick and full runs completed with zero errors and warnings. All counts below are simulated.
+**v1.0.1 passed in QuestaSim 10.7c and Vivado XSim 2023.2 on 30 December 2026.** The RTL and testbenches are the v1.0.0 files, unchanged. Both RTL profiles compiled the core with VHDL-93 lint and synthesis checks and the benches with VHDL-2008. Quick and full Questa runs completed with zero errors and warnings. All counts below are simulated.
 
 | Test | Checked outcome |
 | --- | --- |
@@ -13,6 +13,24 @@
 | Host checks | Tcl stub exercised six modes and recovery, rejected a codec error and reproduced the snapshots. Corrupt BCLK, WS and TX traces were rejected. Additional release checks rejected mismatched fault counts and an unchanged signal in the cable removal control. |
 
 The 36 base cases cross both interfaces, dividers 4/8/256 and sample/slot widths 16/16, 16/24, 16/32, 24/24, 24/32 and 32/32. Four more cases use 24/32 on both paths at nominal 44.1 and 96 kHz in addition to 48 kHz. The simulated periods are rounded to the 1 ps grid. The peer uses deterministic seeds 39/406/773 for TX and 4531/4724/4917 for RX, with fixed handshake jitter generators. Wait time and domain timing checks are independent of the engine state.
+
+## Vivado XSim regression
+
+The XSim script runs the same four VHDL benches as Questa: the serial peer, recovery, FIFO and ZedBoard fixture tests. All passed without changes to the benches, and every pass message with its counts was identical in both simulators. The six ZedBoard capture files were also byte-identical. The Python negative controls and capture decoder run with Questa. XSim supplies no coverage figure here.
+
+Run `vivado -mode batch -source sim/xsim.tcl` from the implementation project root, or add `-tclargs quick` for a short run. Look for `I2S XSIM PASS`. XSim itself can exit with code 0 after a failed assertion, so the script checks the transcript, counts the completed cases and sets the exit code.
+
+## Injected RTL faults
+
+For v1.0.1, twelve isolated copies of the RTL each received one fault. The quick Questa regression rejected all twelve with exit code 1.
+
+| Source | Injected faults |
+| --- | --- |
+| Native | WS one bit late, last received bit lost, overrun replacing the older pair, no direct transfer into an empty transmitter, missing underrun pulse, RX enable sampled within a frame, disabled TX discarding its pair |
+| AXI4-Stream | RX sign extension removed, received lanes swapped |
+| FIFO | Full FIFO blocking a simultaneous write, wrong address after wrap, reset leaving the count unchanged |
+
+The XSim script was tried on the late WS and swapped lanes and rejected both with exit code 1. These runs are outside the coverage results below.
 
 ## Full merged coverage
 
