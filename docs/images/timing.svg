@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="344" viewBox="0 0 515 172" role="img"><title>At the left to right boundary, WS rises one BCLK period before the right MSB. Transmitters update on falling edges. Receivers sample on rising edges.</title>
+<rect x="0" y="0" width="515" height="172" rx="0" fill="#F1F6F7" stroke="none" stroke-width=".65"/>
+<rect x="236" y="10" width="62" height="132" rx="0" fill="#DDF4F2" stroke="none" stroke-width=".65"/>
+<path d="M112,32 L112,141" stroke="#CDDDE0" stroke-width="0.55"/>
+<path d="M112,44 L143.0,44" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M143.0,44 L143.0,30" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M143.0,30 L174,30" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M112,30 L112,44" stroke="#162E3B" stroke-width="1.2"/>
+<rect x="141.5" y="28.5" width="3" height="3" rx="0" fill="#30AFB8" stroke="none" stroke-width=".65"/>
+<path d="M174,32 L174,141" stroke="#CDDDE0" stroke-width="0.55"/>
+<path d="M174,44 L205.0,44" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M205.0,44 L205.0,30" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M205.0,30 L236,30" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M174,30 L174,44" stroke="#162E3B" stroke-width="1.2"/>
+<rect x="203.5" y="28.5" width="3" height="3" rx="0" fill="#30AFB8" stroke="none" stroke-width=".65"/>
+<path d="M236,32 L236,141" stroke="#CDDDE0" stroke-width="0.55"/>
+<path d="M236,44 L267.0,44" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M267.0,44 L267.0,30" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M267.0,30 L298,30" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M236,30 L236,44" stroke="#162E3B" stroke-width="1.2"/>
+<rect x="265.5" y="28.5" width="3" height="3" rx="0" fill="#30AFB8" stroke="none" stroke-width=".65"/>
+<path d="M298,32 L298,141" stroke="#CDDDE0" stroke-width="0.55"/>
+<path d="M298,44 L329.0,44" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M329.0,44 L329.0,30" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M329.0,30 L360,30" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M298,30 L298,44" stroke="#162E3B" stroke-width="1.2"/>
+<rect x="327.5" y="28.5" width="3" height="3" rx="0" fill="#30AFB8" stroke="none" stroke-width=".65"/>
+<path d="M360,32 L360,141" stroke="#CDDDE0" stroke-width="0.55"/>
+<path d="M360,44 L391.0,44" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M391.0,44 L391.0,30" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M391.0,30 L422,30" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M360,30 L360,44" stroke="#162E3B" stroke-width="1.2"/>
+<rect x="389.5" y="28.5" width="3" height="3" rx="0" fill="#30AFB8" stroke="none" stroke-width=".65"/>
+<path d="M422,32 L422,141" stroke="#CDDDE0" stroke-width="0.55"/>
+<path d="M422,44 L453.0,44" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M453.0,44 L453.0,30" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M453.0,30 L484,30" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M422,30 L422,44" stroke="#162E3B" stroke-width="1.2"/>
+<rect x="451.5" y="28.5" width="3" height="3" rx="0" fill="#30AFB8" stroke="none" stroke-width=".65"/>
+<path d="M484,32 L484,141" stroke="#CDDDE0" stroke-width="0.55"/>
+<text x="14" y="42" font-size="9.7" fill="#162E3B" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">BCLK</text>
+<text x="14" y="71" font-size="9.7" fill="#162E3B" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">WS</text>
+<text x="14" y="99" font-size="9.7" fill="#162E3B" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">24 in 32</text>
+<text x="14" y="127" font-size="9.7" fill="#162E3B" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">32 in 32</text>
+<path d="M112,74 L236,74" stroke="#076E73" stroke-width="1"/>
+<path d="M236,74 L236,60" stroke="#076E73" stroke-width="1"/>
+<path d="M236,60 L484,60" stroke="#076E73" stroke-width="1"/>
+<text x="174" y="68" font-size="8.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">Left</text>
+<text x="391.0" y="72" font-size="8.4" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">Right</text>
+<rect x="113" y="86" width="60" height="19" rx="2" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="143.0" y="99" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">Pad 6</text>
+<rect x="113" y="114" width="60" height="19" rx="2" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="143.0" y="127" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">L2</text>
+<rect x="175" y="86" width="60" height="19" rx="2" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="205.0" y="99" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">Pad 7</text>
+<rect x="175" y="114" width="60" height="19" rx="2" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="205.0" y="127" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">L1</text>
+<rect x="237" y="86" width="60" height="19" rx="2" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="267.0" y="99" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">Pad 8</text>
+<rect x="237" y="114" width="60" height="19" rx="2" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="267.0" y="127" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">L0</text>
+<rect x="299" y="86" width="60" height="19" rx="2" fill="#123641" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="329.0" y="99" font-size="9" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">R23</text>
+<rect x="299" y="114" width="60" height="19" rx="2" fill="#123641" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="329.0" y="127" font-size="9" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">R31</text>
+<rect x="361" y="86" width="60" height="19" rx="2" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="391.0" y="99" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">R22</text>
+<rect x="361" y="114" width="60" height="19" rx="2" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="391.0" y="127" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">R30</text>
+<rect x="423" y="86" width="60" height="19" rx="2" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="453.0" y="99" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">R21</text>
+<rect x="423" y="114" width="60" height="19" rx="2" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="453.0" y="127" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">R29</text>
+<text x="267.0" y="22" font-size="8.1" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">1 BCLK</text>
+<text x="329.0" y="22" font-size="8.1" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">MSB</text>
+<text x="257.5" y="159" font-size="9" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">WS changes with the last bit of the current slot. The next falling edge launches the new channel’s MSB.</text>
+</svg>
